@@ -60,3 +60,49 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   .book-copy>h3{font-size:26px;overflow-wrap:anywhere}
   .timeline-head h3{font-size:20px}
 }
+
+/* Final button polish: readable labels and clear primary action contrast. */
+.button,
+.nav-cta {
+  min-height: 48px;
+  padding: 12px 20px;
+  font: 700 15px/1.15 Arial, sans-serif;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.site-nav .nav-cta {
+  padding: 12px 20px;
+}
+
+.button-primary > span {
+  display: inline-flex;
+  align-items: center;
+  margin-inline-start: 0.25em;
+  line-height: 1;
+}
+
+.contact .button-primary {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.contact .button-primary:hover {
+  background: var(--cream);
+  border-color: var(--cream);
+  color: var(--ink);
+}
+
+.contact .button-primary:focus-visible {
+  outline-color: var(--pink);
+}
+
+.button:disabled,
+button:disabled,
+[aria-disabled="true"] {
+  opacity: 0.48;
+  box-shadow: none;
+  transform: none;
+}
