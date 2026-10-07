@@ -90,13 +90,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 }
 
 .contact .button-primary:hover {
-  background: var(--cream);
-  border-color: var(--cream);
-  color: var(--ink);
-}
-
-.contact .button-primary:focus-visible {
-  outline-color: var(--pink);
+  background: var(--purple);
+  border-color: var(--purple);
+  color: #fff;
 }
 
 .button:disabled,
